@@ -1,0 +1,14 @@
+never pWillEnterC {    /* !(<> (csp)) */
+accept_init:
+T0_init:
+	do
+	:: (! ((csp))) -> goto T0_init
+	od;
+}
+never pWillEnterQ {    /* !(<> (csq)) */
+accept_init:
+T0_init:
+	do
+	:: (! ((csq))) -> goto T0_init
+	od;
+}

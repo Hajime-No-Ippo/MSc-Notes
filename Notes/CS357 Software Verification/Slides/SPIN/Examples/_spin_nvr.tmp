@@ -1,0 +1,9 @@
+never ltl_0 {    /* !([] (! (((P@cs)) && ((Q@cs))))) */
+T0_init:
+	do
+	:: atomic { (! ((! (((P@cs)) && ((Q@cs)))))) -> assert(!(! ((! (((P@cs)) && ((Q@cs))))))) }
+	:: (1) -> goto T0_init
+	od;
+accept_all:
+	skip
+}
